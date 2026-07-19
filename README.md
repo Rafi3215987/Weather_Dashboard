@@ -1,6 +1,6 @@
 # Weather Dashboard
 
-A Python-based weather dashboard application that provides real-time weather information and forecasts.
+A Python-based weather dashboard with real-time weather data, location-based forecasts, and a responsive user interface.
 
 ## Features
 
